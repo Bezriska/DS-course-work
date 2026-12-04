@@ -1,0 +1,120 @@
+{"id":"vitaliy_001_001","text":"Can we do coffee at half six instead? My bus is stuck behind roadworks.","label":"ham","scenario":"meeting_reschedule","method":"generated"}
+{"id":"vitaliy_001_002","text":"I put the spare key in the blue tin by the back door. Bring it in when you get home pls.","label":"ham","scenario":"spare_key","method":"generated"}
+{"id":"vitaliy_001_003","text":"Your bike is ready for collection from the workshop. Bring your repair ticket when you come in.","label":"ham","scenario":"repair_collection","method":"generated"}
+{"id":"vitaliy_001_004","text":"Yh got your notes. I'll print a copy before class.","label":"ham","scenario":"class_notes","method":"generated"}
+{"id":"vitaliy_001_005","text":"Spring sofa clearance. Save 40% on selected sets this weekend. Browse the sale at sofaoffer.example.","label":"spam","scenario":"furniture_clearance","method":"generated"}
+{"id":"vitaliy_001_006","text":"Did u turn the oven off? I'm halfway to the station and can't remember.","label":"ham","scenario":"household_check","method":"generated"}
+{"id":"vitaliy_001_007","text":"I'm outside the side entrance with the big bag. The main doors are locked.","label":"ham","scenario":"pickup_location","method":"generated"}
+{"id":"vitaliy_001_008","text":"Your dental appointment is confirmed for Tuesday at 3:20 pm. Please arrive ten minutes early.","label":"ham","scenario":"appointment_confirmation","method":"generated"}
+{"id":"vitaliy_001_009","text":"Sry only just saw this. The salad is in the fridge if you still want it.","label":"ham","scenario":"leftover_food","method":"generated"}
+{"id":"vitaliy_001_010","text":"Could you feed the rabbit before you go? The pellets are in the jar under the sink.","label":"ham","scenario":"pet_care","method":"generated"}
+{"id":"vitaliy_001_011","text":"The library book you reserved is ready at the front desk. We'll hold it until Friday.","label":"ham","scenario":"library_reservation","method":"generated"}
+{"id":"vitaliy_001_012","text":"Your number was selected in our weekend draw. A holiday voucher has been reserved for you at luckybreak.example.","label":"spam","scenario":"unsolicited_prize_draw","method":"generated"}
+{"id":"vitaliy_001_013","text":"Got the seat by the window. Come through the carriage behind the cafe bit.","label":"ham","scenario":"train_seat","method":"generated"}
+{"id":"vitaliy_001_014","text":"Left my scarf at yours I think. Any chance it's on the chair in the hall?","label":"ham","scenario":"forgotten_scarf","method":"generated"}
+{"id":"vitaliy_001_015","text":"Your grocery order is packed and ready. Collection is at bay 4 during your 5 to 6 pm slot.","label":"ham","scenario":"grocery_pickup","method":"generated"}
+{"id":"vitaliy_001_016","text":"Turns out the thing I thought was a mouse was a sock behind the radiator lol.","label":"ham","scenario":"household_joke","method":"generated"}
+{"id":"vitaliy_001_017","text":"Can u swap shifts with me next Wed? I can cover your Sunday morning.","label":"ham","scenario":"shift_swap","method":"generated"}
+{"id":"vitaliy_001_018","text":"No worries, just leave the parcel with the caretaker if I'm still out.","label":"ham","scenario":"delivery_arrangement","method":"generated"}
+{"id":"vitaliy_001_019","text":"The pottery lesson you booked has moved to room 2. Your start time is still 7 pm.","label":"ham","scenario":"classroom_change","method":"generated"}
+{"id":"vitaliy_001_020","text":"Get daily football tips by text for 3 pounds a week. New subscribers get the first three days free. Reply START to join.","label":"spam","scenario":"paid_subscription_offer","method":"generated"}
+{"id":"vitaliy_001_021","text":"Do we need a baking tray for tonight? I've got a spare if the flat doesn't have one.","label":"ham","scenario":"cooking_supplies","method":"generated"}
+{"id":"vitaliy_001_022","text":"Bag's still at the desk. They said you can collect it up till eight.","label":"ham","scenario":"lost_property","method":"generated"}
+{"id":"vitaliy_001_023","text":"Your print order is ready. The proof you approved is still available at printdesk.example/proof.","label":"ham","scenario":"print_order_status","method":"generated"}
+{"id":"vitaliy_001_024","text":"Not coming round tonight after all. Headache's back so I'm going straight to bed.","label":"ham","scenario":"visit_cancellation","method":"generated"}
+{"id":"vitaliy_001_025","text":"Cheers for driving earlier. Made it just in time to get the last ticket.","label":"ham","scenario":"thanks_for_ride","method":"generated"}
+{"id":"vitaliy_001_026","text":"I've got the drill but forgot the bits. Are yours in the shed or shall I bring some?","label":"ham","scenario":"shared_tools","method":"generated"}
+{"id":"vitaliy_001_027","text":"We've received the return you requested. Your refund should appear within five working days.","label":"ham","scenario":"return_confirmation","method":"generated"}
+{"id":"vitaliy_001_028","text":"Ok ta, I'll wait inside by the lifts so you don't have to stand in the rain.","label":"ham","scenario":"indoor_meeting_point","method":"generated"}
+{"id":"vitaliy_001_029","text":"Need extra storage this winter? New customers get half price on lockers for the first month. Reply RENT for availability.","label":"spam","scenario":"storage_promotion","method":"generated"}
+{"id":"vitaliy_001_030","text":"Found the right platform now. Don't run, the board says the train's ten mins late.","label":"ham","scenario":"train_delay_update","method":"generated"}
+{"id":"vitaliy_001_031","text":"Would you mind sending me the lentil recipe? Mine came out like wallpaper paste.","label":"ham","scenario":"recipe_request","method":"generated"}
+{"id":"vitaliy_001_032","text":"Your swimming lane booking for 7:30 tomorrow is confirmed. Please check in at reception.","label":"ham","scenario":"swim_booking","method":"generated"}
+{"id":"vitaliy_001_033","text":"Lights are flickering upstairs again. Could you check if the downstairs ones are doing it too?","label":"ham","scenario":"home_maintenance","method":"generated"}
+{"id":"vitaliy_001_034","text":"Yep that photo will do. Can you send the original tho? The screenshot looks a bit blurry.","label":"ham","scenario":"photo_request","method":"generated"}
+{"id":"vitaliy_001_035","text":"Thanks for booking the walking tour. Your meeting point and route are at townwalk.example/booking.","label":"ham","scenario":"tour_booking_details","method":"generated"}
+{"id":"vitaliy_001_036","text":"Good luck with the exam. I'll be by the canteen when you get out if you fancy lunch.","label":"ham","scenario":"exam_encouragement","method":"generated"}
+{"id":"vitaliy_001_037","text":"You have an unclaimed shopping credit on your mobile account. View the offer at creditnotice.example before it expires.","label":"spam","scenario":"false_credit_notice","method":"generated"}
+{"id":"vitaliy_001_038","text":"Put your mug back on the top shelf, far right. The handle's fixed now.","label":"ham","scenario":"repaired_mug","method":"generated"}
+{"id":"vitaliy_001_039","text":"Hey, did the tutor say we need to bring the draft or just have it ready on our laptops?","label":"ham","scenario":"assignment_clarification","method":"generated"}
+{"id":"vitaliy_001_040","text":"I'm almost home. If you're still at the shop could you grab bread? We've got plenty of milk.","label":"ham","scenario":"shopping_request","method":"generated"}
+{"id":"vitaliy_002_001","text":"Can you bring the little pump to the park? My front tyre's gone flat again.","label":"ham","scenario":"bike_pump_request","method":"generated"}
+{"id":"vitaliy_002_002","text":"They've moved our pitch to the one behind the school. Warm up at the usual time.","label":"ham","scenario":"sports_pitch_change","method":"generated"}
+{"id":"vitaliy_002_003","text":"I'm letting the plumber in at eight. Any idea which cupboard the stopcock's in?","label":"ham","scenario":"plumber_visit","method":"generated"}
+{"id":"vitaliy_002_004","text":"Your ticket for tonight's film is ready. Show the code at cinemaqueue.example/ticket when you arrive.","label":"ham","scenario":"cinema_ticket_delivery","method":"generated"}
+{"id":"vitaliy_002_005","text":"Nah the green jumper's mine. Yours is the one with the patch on the sleeve.","label":"ham","scenario":"jumper_mixup","method":"generated"}
+{"id":"vitaliy_002_006","text":"New gym memberships are 15 pounds a month until Sunday. Reply JOIN to receive the opening offer.","label":"spam","scenario":"gym_membership_promotion","method":"generated"}
+{"id":"vitaliy_002_007","text":"Could you water the basil while I'm away? Just a bit round the edge of the pot.","label":"ham","scenario":"plant_care","method":"generated"}
+{"id":"vitaliy_002_008","text":"Made it down the hill in one piece. My knees would like a word though.","label":"ham","scenario":"hike_update","method":"generated"}
+{"id":"vitaliy_002_009","text":"The van you hired is ready. Please bring your booking confirmation to the depot before noon.","label":"ham","scenario":"van_hire_pickup","method":"generated"}
+{"id":"vitaliy_002_010","text":"Can u keep the dog in for a sec? I've got both hands full of shopping.","label":"ham","scenario":"coming_in_with_shopping","method":"generated"}
+{"id":"vitaliy_002_011","text":"Dw about the slides. I fixed the chart and sent the new version to the group.","label":"ham","scenario":"group_project_update","method":"generated"}
+{"id":"vitaliy_002_012","text":"Your request to pause swimming lessons has been processed. The next lesson is on 12 May.","label":"ham","scenario":"lesson_pause_confirmation","method":"generated"}
+{"id":"vitaliy_002_013","text":"Did the parcel have bubble wrap in it? Keep it if you haven't binned it yet.","label":"ham","scenario":"packing_material_request","method":"generated"}
+{"id":"vitaliy_002_014","text":"Your mobile number has been picked in a weekend draw. A tablet is waiting for the winner at weekendprize.example.","label":"spam","scenario":"unsolicited_tablet_draw","method":"generated"}
+{"id":"vitaliy_002_015","text":"We used the last egg this morning. There's enough flour for pancakes if you pick some up.","label":"ham","scenario":"breakfast_supplies","method":"generated"}
+{"id":"vitaliy_002_016","text":"I can hear your alarm through the wall lol. Are you actually awake?","label":"ham","scenario":"alarm_check","method":"generated"}
+{"id":"vitaliy_002_017","text":"Your glasses have arrived at the optician. The fitting you booked for Saturday is confirmed.","label":"ham","scenario":"glasses_fitting","method":"generated"}
+{"id":"vitaliy_002_018","text":"Couldn't get the lid loose either. Try running it under the hot tap.","label":"ham","scenario":"jar_opening_tip","method":"generated"}
+{"id":"vitaliy_002_019","text":"We're rehearsing the last song first tonight. Bring the sheet with the pencil marks on it.","label":"ham","scenario":"rehearsal_order_change","method":"generated"}
+{"id":"vitaliy_002_020","text":"Your table for four is booked for 8 pm. We have noted the high chair request.","label":"ham","scenario":"restaurant_reservation","method":"generated"}
+{"id":"vitaliy_002_021","text":"Daily horoscope alerts by text, 2 pounds per week. Reply STARS to start your subscription.","label":"spam","scenario":"horoscope_subscription_pitch","method":"generated"}
+{"id":"vitaliy_002_022","text":"The rain's stopped here. Shall we take the long way along the canal after lunch?","label":"ham","scenario":"walk_route_plan","method":"generated"}
+{"id":"vitaliy_002_023","text":"Sorry I got the day wrong. I'm free on Thu if you haven't found anyone else to help.","label":"ham","scenario":"date_mixup","method":"generated"}
+{"id":"vitaliy_002_024","text":"I stuck a label on your leftovers. Otherwise the lads would've had them by now.","label":"ham","scenario":"saved_leftovers","method":"generated"}
+{"id":"vitaliy_002_025","text":"The council has logged the missed bin collection you reported. Please put the bin out by 7 am tomorrow.","label":"ham","scenario":"bin_collection_response","method":"generated"}
+{"id":"vitaliy_002_026","text":"Could u bring the tall stool upstairs? Can't reach the top shelf to get the boxes down.","label":"ham","scenario":"stool_request","method":"generated"}
+{"id":"vitaliy_002_027","text":"Yeah I read it on the bus. Didn't expect the dog to turn up again at the end.","label":"ham","scenario":"book_reaction","method":"generated"}
+{"id":"vitaliy_002_028","text":"Your test results are ready to view in your clinic portal at careportal.example/results.","label":"ham","scenario":"test_results_notice","method":"generated"}
+{"id":"vitaliy_002_029","text":"If you see my locker open, could you shut it? Pulled the door behind me but didn't hear it click.","label":"ham","scenario":"locker_check","method":"generated"}
+{"id":"vitaliy_002_030","text":"Can't call rn, the baby's finally asleep. Text me what you need.","label":"ham","scenario":"quiet_text_request","method":"generated"}
+{"id":"vitaliy_002_031","text":"That's fine by me. Put me down for the longer slot if nobody else wants it.","label":"ham","scenario":"volunteer_slot_preference","method":"generated"}
+{"id":"vitaliy_002_032","text":"The sewing machine you lent me is packed up. Want me to drop it off on my way past?","label":"ham","scenario":"returning_borrowed_equipment","method":"generated"}
+{"id":"vitaliy_002_033","text":"Home insulation offer for your area. Free loft survey and a discount on installation this month. Reply LOFT for a quote.","label":"spam","scenario":"insulation_sales_campaign","method":"generated"}
+{"id":"vitaliy_002_034","text":"The little parcel is the birthday card. Leave it wrapped till we all get there pls.","label":"ham","scenario":"birthday_surprise","method":"generated"}
+{"id":"vitaliy_002_035","text":"Your pet's vaccination record is ready. The paper copy can be collected from reception.","label":"ham","scenario":"pet_record_collection","method":"generated"}
+{"id":"vitaliy_002_036","text":"Just got to the allotment. The patch by the fence is still muddy so wear old shoes.","label":"ham","scenario":"allotment_conditions","method":"generated"}
+{"id":"vitaliy_002_037","text":"I've saved you a copy of the programme. It has the photo of us looking the wrong way.","label":"ham","scenario":"event_programme_kept","method":"generated"}
+{"id":"vitaliy_002_038","text":"Account notice: a bonus balance has been added to your rewards wallet. Unclaimed balances expire tonight. See walletupdate.example.","label":"spam","scenario":"false_rewards_balance_notice","method":"generated"}
+{"id":"vitaliy_002_039","text":"Screen's gone black but I can still hear it. Got a spare monitor I could test it with?","label":"ham","scenario":"monitor_troubleshooting","method":"generated"}
+{"id":"vitaliy_002_040","text":"We've moved the board games into the kitchen. The sitting room's too cold with that window open.","label":"ham","scenario":"board_game_room_change","method":"generated"}
+{"id":"vitaliy_003_001","text":"Can you bring a torch down to the cellar? The bulb's gone and I can't see the fuse box.","label":"ham","scenario":"cellar_torch_request","method":"generated"}
+{"id":"vitaliy_003_002","text":"I'll take the morning coach after all. Could you tell the others I'll miss breakfast?","label":"ham","scenario":"coach_plan_change","method":"generated"}
+{"id":"vitaliy_003_003","text":"End of season carpet sale. Free fitting on orders over 200 pounds this week. Reply FLOOR for available colours.","label":"spam","scenario":"carpet_sale","method":"generated"}
+{"id":"vitaliy_003_004","text":"The hearing test you booked has moved from 10:30 to 11:15. Please reply if the new time is unsuitable.","label":"ham","scenario":"hearing_test_reschedule","method":"generated"}
+{"id":"vitaliy_003_005","text":"Yep the soup froze fine. Just give it a stir halfway through warming it up.","label":"ham","scenario":"reheating_advice","method":"generated"}
+{"id":"vitaliy_003_006","text":"Left you the last slice but you'll have to look behind the yoghurt or it'll disappear.","label":"ham","scenario":"saved_cake_slice","method":"generated"}
+{"id":"vitaliy_003_007","text":"The zip on my coat's stuck halfway. Any chance you could have a look later?","label":"ham","scenario":"stuck_zip","method":"generated"}
+{"id":"vitaliy_003_008","text":"Your camping pitch is confirmed for Friday. Check in at the hut by the entrance before 8 pm.","label":"ham","scenario":"campsite_check_in","method":"generated"}
+{"id":"vitaliy_003_009","text":"Can u wait with the kids for ten mins? The queue at the chemist hasn't moved.","label":"ham","scenario":"brief_childcare_request","method":"generated"}
+{"id":"vitaliy_003_010","text":"Found it! The missing puzzle piece was stuck to the bottom of my slipper.","label":"ham","scenario":"found_puzzle_piece","method":"generated"}
+{"id":"vitaliy_003_011","text":"Enter our text draw for a year's worth of cinema tickets. Entries close Friday and each entry costs 2 pounds. Reply DRAW to enter.","label":"spam","scenario":"paid_cinema_prize_draw","method":"generated"}
+{"id":"vitaliy_003_012","text":"The team photo is at quarter to two. Wear the plain white top if you've got it.","label":"ham","scenario":"team_photo_reminder","method":"generated"}
+{"id":"vitaliy_003_013","text":"Your parcel locker is ready to open. Use the collection PIN shown in your order confirmation.","label":"ham","scenario":"parcel_locker_pickup","method":"generated"}
+{"id":"vitaliy_003_014","text":"Running five mins behind. Could u put my name down at the door so I don't lose my place?","label":"ham","scenario":"late_arrival_request","method":"generated"}
+{"id":"vitaliy_003_015","text":"That noise was the washing machine. One of the buttons came off my jeans again.","label":"ham","scenario":"laundry_noise","method":"generated"}
+{"id":"vitaliy_003_016","text":"Your request for a larger recycling bin has been approved. The replacement is due on Monday.","label":"ham","scenario":"recycling_bin_replacement","method":"generated"}
+{"id":"vitaliy_003_017","text":"Don't get off at the first stop. The path from the next one is much less steep.","label":"ham","scenario":"bus_stop_directions","method":"generated"}
+{"id":"vitaliy_003_018","text":"Still want to borrow the sleeping bag? I can leave it with the porter before work.","label":"ham","scenario":"sleeping_bag_loan","method":"generated"}
+{"id":"vitaliy_003_019","text":"Get two new ringtone downloads every week for 4 pounds a month. Reply TONE to join the club.","label":"spam","scenario":"ringtone_subscription_offer","method":"generated"}
+{"id":"vitaliy_003_020","text":"I forgot to say the oven runs hot. Take a peek at the biscuits after ten mins.","label":"ham","scenario":"baking_timing_tip","method":"generated"}
+{"id":"vitaliy_003_021","text":"Your parcel return label is ready at returncounter.example/label. You can show it at the drop off desk.","label":"ham","scenario":"parcel_return_label","method":"generated"}
+{"id":"vitaliy_003_022","text":"Yeah that bit was confusing. Read the footnote on page six, it cleared it up for me.","label":"ham","scenario":"reading_discussion","method":"generated"}
+{"id":"vitaliy_003_023","text":"Anybody seen the orange bucket? Need it to catch the drip under the sink.","label":"ham","scenario":"leak_bucket_request","method":"generated"}
+{"id":"vitaliy_003_024","text":"The crossing by the market's closed. Meet me by the bakery on this side of the road.","label":"ham","scenario":"pedestrian_detour","method":"generated"}
+{"id":"vitaliy_003_025","text":"Your room reservation has been changed to a twin as requested. The check in date is unchanged.","label":"ham","scenario":"hotel_room_change","method":"generated"}
+{"id":"vitaliy_003_026","text":"We lost the first set but took the next two. My serve's getting less rubbish at last.","label":"ham","scenario":"tennis_match_update","method":"generated"}
+{"id":"vitaliy_003_027","text":"Could you leave the landing light on? I'll be back late and the switch by the stairs is broken.","label":"ham","scenario":"leave_light_on","method":"generated"}
+{"id":"vitaliy_003_028","text":"Sorry I missed your call. Palms were covered in paint and I couldn't get the phone out.","label":"ham","scenario":"missed_call_explanation","method":"generated"}
+{"id":"vitaliy_003_029","text":"Your request to renew the parking permit has been received. The existing permit is valid until the end of June.","label":"ham","scenario":"parking_permit_renewal","method":"generated"}
+{"id":"vitaliy_003_030","text":"Managed to fix the chain with that bent screwdriver. I'll owe you a new one if it snaps.","label":"ham","scenario":"chain_repair_update","method":"generated"}
+{"id":"vitaliy_003_031","text":"Can u pick a film before I get there? Last time we spent longer choosing than watching.","label":"ham","scenario":"film_night_choice","method":"generated"}
+{"id":"vitaliy_003_032","text":"Final notice from Parcel Rewards. You qualify for a free delivery upgrade. The offer appears only at parcelperks.example today.","label":"spam","scenario":"false_delivery_upgrade_notice","method":"generated"}
+{"id":"vitaliy_003_033","text":"I got a place on the course! Looks like I'll be off on Mondays from next month.","label":"ham","scenario":"course_acceptance_news","method":"generated"}
+{"id":"vitaliy_003_034","text":"Tickets for the talk you reserved are now available at lecturedesk.example/tickets. Doors open at six.","label":"ham","scenario":"lecture_ticket_release","method":"generated"}
+{"id":"vitaliy_003_035","text":"Think I might've left my headphones on the desk. Can you have a quick look before you lock up?","label":"ham","scenario":"forgotten_headphones","method":"generated"}
+{"id":"vitaliy_003_036","text":"Take the small umbrella. The big one's missing two spokes and turns inside out.","label":"ham","scenario":"umbrella_advice","method":"generated"}
+{"id":"vitaliy_003_037","text":"Yep I'm happy with the second design. Could we make the date a bit easier to read?","label":"ham","scenario":"design_feedback","method":"generated"}
+{"id":"vitaliy_003_038","text":"Your cycle booking has been cancelled as requested. Please leave the bike at any return stand before 6 pm.","label":"ham","scenario":"cycle_hire_cancellation","method":"generated"}
+{"id":"vitaliy_003_039","text":"It's alright, I can finish the shelves on Sunday. Just send me the measurements when you get a chance.","label":"ham","scenario":"shelf_measurement_request","method":"generated"}
+{"id":"vitaliy_003_040","text":"Earn from home by rating samples in our consumer panel. Registration is open now at panelincome.example. New members get a welcome bonus.","label":"spam","scenario":"unsolicited_paid_panel_pitch","method":"generated"}
