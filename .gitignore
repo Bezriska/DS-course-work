@@ -34,3 +34,9 @@ label_studio_data/
 
 # Архивы для Google Диска
 dist/
+
+# Генерируемые датасеты и манифесты
+data/*/synthetic/*
+!data/*/synthetic/.gitkeep
+!data/*/synthetic/generated_maxim.jsonl
+!data/*/synthetic/augmented_maxim.jsonl
