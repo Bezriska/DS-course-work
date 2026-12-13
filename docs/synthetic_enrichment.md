@@ -46,7 +46,7 @@
 | SMS | [562 сообщения](../data/sms_spam/synthetic/generated_maxim.jsonl) | [188 сообщений](../data/sms_spam/synthetic/augmented_maxim.jsonl) |
 | Clotho | [563 записи](../data/clotho/synthetic/generated_maxim.jsonl) | [187 записей](../data/clotho/synthetic/augmented_maxim.jsonl) |
 
-Архив для Google Диска `clotho_maxim_audio.zip` содержит только 750 FLAC. Распакуйте его в `data/clotho/synthetic/`, чтобы пути из поля `audio` указывали на файлы внутри `audio/`. SHA-256 подготовленного архива — `a2e3647b14a8bbd83be5b3de0918cb12f752e3f2156dae91d1c1f7249bb8a8c0`.
+Архив `clotho_maxim_audio.zip` в [папке на Google Диске](https://drive.google.com/drive/folders/1joSC7tzOh_6nN4kVb3RmjCcI2BTVkJoE?usp=share_link) содержит только 750 FLAC. Распакуйте его в `data/clotho/synthetic/`, чтобы пути из поля `audio` указывали на файлы внутри `audio/`. SHA-256 подготовленного архива — `a2e3647b14a8bbd83be5b3de0918cb12f752e3f2156dae91d1c1f7249bb8a8c0`.
 
 В процедурных сценах Максима поле `model` обозначает алгоритм, `prompt` содержит название сцены, а `batch_number` равен 1 для всей серии. Загрузчик должен учитывать все доступные поля `caption_1`…`caption_5`. В сгенерированных записях Виталия заполнены две подписи, у Максима пять.
 
