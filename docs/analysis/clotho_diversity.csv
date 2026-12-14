@@ -1,0 +1,9 @@
+group,distinct2_150,unique_150
+original,0.8013,1.0
+generated,0.5607,0.6227
+generated_maxim,0.3219,0.3692
+generated_vitaliy,0.8851,1.0
+augmented,0.7861,0.9984
+augmented_maxim,0.7784,1.0
+augmented_vitaliy,0.7746,1.0
+synthetic,0.703,0.7939

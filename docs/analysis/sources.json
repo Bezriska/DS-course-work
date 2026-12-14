@@ -1,0 +1,56 @@
+{
+  "sms_matches_uci": 0,
+  "sms_matches_manual": 0,
+  "sms_template_matches_heldout": [],
+  "sms_parent_template_matches_heldout": [
+    "vitaliy_aug_001_007",
+    "vitaliy_aug_001_021",
+    "vitaliy_aug_003_032",
+    "vitaliy_aug_003_039",
+    "vitaliy_aug_004_017"
+  ],
+  "sms_nearest_cosine_090": 14,
+  "sms_nearest_cosine_095": 0,
+  "audio_source_count": 351,
+  "audio_licenses": {
+    "http://creativecommons.org/publicdomain/zero/1.0/": 173,
+    "http://creativecommons.org/licenses/by/3.0/": 158,
+    "http://creativecommons.org/licenses/by-nc/3.0/": 20,
+    "http://creativecommons.org/licenses/sampling+/1.0/": 6
+  },
+  "audio_changed_captions": [
+    [
+      "v_aug_0046",
+      4,
+      5
+    ],
+    [
+      "v_aug_0057",
+      5,
+      13
+    ],
+    [
+      "v_aug_0110",
+      3,
+      9
+    ],
+    [
+      "v_aug_0155",
+      1,
+      16
+    ]
+  ],
+  "audio_methods": {
+    "gain_and_mild_eq": 187,
+    "noise": 60,
+    "tempo": 55,
+    "pitch": 55
+  },
+  "audio_caption_length_flags": [
+    [
+      "v_aug_0046",
+      4,
+      5
+    ]
+  ]
+}

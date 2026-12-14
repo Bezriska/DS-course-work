@@ -1,0 +1,7 @@
+dataset,group,train,heldout,ppl
+sms_spam,original,983,295,8.465
+sms_spam,generated,983,295,8.087
+sms_spam,augmented,983,295,7.896
+clotho,original,961,300,5.667
+clotho,generated,961,300,7.211
+clotho,augmented,961,300,5.688

@@ -1,0 +1,9 @@
+group,n_ref,mean,sd
+original,961,16.84,6.497
+generated,961,33.387,9.197
+generated_maxim,961,70.486,10.718
+generated_vitaliy,961,54.348,17.147
+augmented,961,18.332,4.023
+augmented_maxim,961,15.744,2.855
+augmented_vitaliy,961,25.473,6.335
+synthetic,961,23.926,4.856

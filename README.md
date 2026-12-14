@@ -179,6 +179,8 @@ python3 src/project_stats.py --revised-out dist/clotho_maxim_revised_50.json
 
 ## Синтетическое обогащение
 
+[Анализ качества синтетики обоих участников](docs/analysis/README.md) охватывает 1 534 SMS и 1 490 аудио. В отчёте приведены перплексия, t-SNE, сравнение аудиопризнаков и проверки утечек.
+
 [Аудио Максима на Google Диске](https://drive.google.com/drive/folders/1joSC7tzOh_6nN4kVb3RmjCcI2BTVkJoE?usp=share_link) — 750 записей Clotho в архиве `clotho_maxim_audio.zip`.
 
 Подготовка 1 500 синтетических объектов Максима для сокращённой базы из 3 000 объектов описана в [отчёте о синтетике](docs/synthetic_enrichment.md). В нём приведены квоты, способы генерации и команды проверки.
